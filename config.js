@@ -4,8 +4,8 @@
  */
 window.LUCKYCAT_PROFILE = {
   name: "Luckycat - VNT",
-  avatar: "./assets/avt.png",
-  bio: "",
+  avatar: "./assets/avatar.jpg",
+  bio: "Cybersecurity Enthusiast | Digital Forensics",
   socials: [
     {
       id: "facebook",
