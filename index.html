@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="vi" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111213" />
+    <meta
+      name="description"
+      content="Luckycat - VNT | Personal profile and social links."
+    />
+    <title>Luckycat - VNT</title>
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+    <link rel="preload" as="image" href="./assets/avatar.jpg" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./config.js" defer></script>
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <button
+      class="theme-toggle"
+      id="themeToggle"
+      type="button"
+      aria-label="Chuyển sang giao diện sáng"
+      title="Chuyển giao diện"
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="12" cy="12" r="4" />
+        <path d="M12 2v2.1M12 19.9V22M4.93 4.93l1.48 1.48m11.18 11.18 1.48 1.48M2 12h2.1m15.8 0H22M4.93 19.07l1.48-1.48M17.59 6.41l1.48-1.48" />
+      </svg>
+    </button>
+
+    <main class="page-shell">
+      <div class="background-glow" aria-hidden="true"></div>
+
+      <section class="profile" aria-label="Luckycat VNT profile">
+        <div class="avatar-frame">
+          <img
+            class="avatar"
+            id="profileAvatar"
+            src="./assets/avatar.jpg"
+            alt="Ảnh đại diện Luckycat - VNT"
+          />
+        </div>
+
+        <h1 class="profile-name" id="profileName">Luckycat - VNT</h1>
+
+        <div
+          class="bio-panel"
+          id="bioPanel"
+          aria-label="Giới thiệu ngắn"
+        ></div>
+
+        <nav
+          class="social-links"
+          id="socialLinks"
+          aria-label="Liên kết mạng xã hội"
+        ></nav>
+      </section>
+    </main>
+  </body>
+</html>
