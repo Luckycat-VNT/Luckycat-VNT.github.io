@@ -4,13 +4,13 @@
  */
 window.LUCKYCAT_PROFILE = {
   name: "Luckycat - VNT",
-  avatar: "./assets/avatar.jpg",
+  avatar: "./assets/avt.png",
   bio: "",
   socials: [
     {
       id: "facebook",
       label: "Facebook",
-      url: "", // Paste your Facebook profile URL here.
+      url: "https://www.facebook.com/share/1ETNLetPwu/", // Paste your Facebook profile URL here.
     },
     {
       id: "github",
